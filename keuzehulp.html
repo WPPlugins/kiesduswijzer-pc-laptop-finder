@@ -1,0 +1,518 @@
+<!doctype html><html lang="nl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>KiesDusWijzer Computeradvies</title><link rel="stylesheet" href="stijl34.css?v=3.8.2">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f3;color:#262827;font:16px/1.5 'Segoe UI',system-ui,sans-serif}main{max-width:1070px;margin:auto;padding:clamp(12px,3vw,36px)}header{color:white;background:#2c2e2e;border-radius:20px;position:relative;overflow:hidden;padding:clamp(24px,4vw,48px);isolation:isolate}header:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#282a2b 18%,#282a2bf2 47%,#282a2b35 100%),url('beelden/keuze-laptop.png') right center/cover}header p{max-width:480px;margin:6px 0;color:#e6e7e5}header strong{letter-spacing:.13em;font-size:.81rem}header strong b{color:#ffa455}h1{font-size:clamp(2rem,4.7vw,3.8rem);line-height:1.04;letter-spacing:-.055em;margin:24px 0 15px;max-width:600px}h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2;letter-spacing:-.035em;margin:4px 0 12px}h3{margin:5px 0;font-size:1.22rem}p{margin:4px 0 16px}.box{background:white;border:1px solid #dcdedb;border-radius:16px;padding:clamp(19px,3vw,34px);margin-top:16px}nav{display:flex;gap:7px;margin:22px 0 8px}nav button{flex:1;padding:9px 0;border-top:4px solid #d5d6d3;font-weight:650;color:#626562}nav .current{border-color:#e57928;color:#232523}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.fields label{font-weight:600}.fields input,.fields select{display:block;width:100%;margin-top:5px;padding:11px 12px;border:1px solid #aeb2ac;border-radius:7px;background:white;font:inherit;color:inherit}fieldset{border:0;padding:0;margin:20px 0}legend{font-weight:650;margin-bottom:8px}.pill{display:inline-flex;align-items:center;margin:3px 4px 3px 0;border:1px solid #c5c7c3;border-radius:9px;padding:10px;gap:5px}.pill:has(:checked){background:#fff1e5;border-color:#da752b}input{accent-color:#b24c0d}small{display:block;font-size:.88rem;color:#575c58}.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px}.primary,button,.link{border-radius:8px;border:1px solid #bbbfba;color:#242627;font:inherit;font-weight:650;padding:10px 15px;background:white;cursor:pointer;text-decoration:none}.primary{background:#ff994b;border-color:#ff994b}.offer{padding:18px;border:1px solid #d4d7d2;border-radius:11px;display:flex;flex-direction:column;align-items:flex-start;gap:5px}.offer a{margin-top:auto;color:#82400e;font-weight:700}.price{font-size:1.65rem;letter-spacing:-.05em}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:10px;margin:15px 0}.spec{font-size:.94rem;color:#484c49}.note{margin-top:12px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bb560c;outline-offset:3px}[hidden]{display:none!important}@media(max-width:600px){.fields{grid-template-columns:1fr}nav{font-size:.9rem}main{padding:10px}header:after{opacity:.68}} 
+
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(225px,100%),1fr));gap:10px}.choice{position:relative;display:grid;grid-template-columns:54px 1fr;align-items:center;gap:12px;padding:14px 28px 14px 12px;border:1px solid #ccd0cb;border-radius:12px;cursor:pointer}.choice input{position:absolute;right:7px;top:8px}.choice:has(:checked){background:#fff3e8;border-color:#ad5417}.art{background:#ffead9;border-radius:11px;width:54px;height:53px;display:grid;place-items:center;font-size:30px}.offer .art{width:100%;height:68px;font-size:40px}.choice small{line-height:1.35;margin-top:3px}input[type=number]{font:inherit;padding:9px;max-width:100%}footer{margin:18px 0;color:#575c58}
+nav{flex-wrap:wrap;gap:6px}nav button{min-width:83px}.offer button{margin-top:auto}.line{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #ddd}.total{font-weight:750;font-size:1.25rem}.actions a{display:inline-block}textarea{width:100%;font:inherit;padding:12px;border-radius:8px}a.primary{text-decoration:none;color:#242627;padding:11px 16px;border-radius:8px;font-weight:650}.sizes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:18px 0 8px}.sizes figure{margin:0;padding:4px 0 10px;text-align:center;border:2px solid transparent;border-radius:10px;background:#f6f6f4}.sizes svg{width:100%;display:block}.sizes small{font-size:.8rem}fieldset:has([value="travel"]:checked) [data-size="travel"],fieldset:has([value="both"]:checked) [data-size="both"],fieldset:has([value="desk"]:checked) [data-size="desk"]{border-color:#ad5417;background:#fff3e8}nav button{text-align:left;border:0;border-top:4px solid #d5d6d3;border-radius:0;background:transparent}nav button:disabled{color:#757775;cursor:default}nav button:enabled:hover{text-decoration:underline}nav button.current{border-color:#e57928}.product-photo{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:8px}.offer{min-width:0}#places{grid-template-columns:repeat(3,minmax(0,1fr))}#places label{display:flex;flex-direction:column;align-items:stretch;padding:16px;justify-content:space-between}#places .art{display:none}#places figure{margin:8px 0 0;text-align:center}#places svg{display:block;width:100%}#places figcaption b{display:none}.offer.recommended{border:2px solid #d17a38}.recommend-label{font-size:.87rem;font-weight:700;color:#7a370a;background:#fff0df;padding:4px 8px;border-radius:4px}@media(max-width:620px){#places{grid-template-columns:1fr}#places label{display:grid;grid-template-columns:1fr 40%;align-items:center}#places figure{margin:0}}#budget-details summary{cursor:pointer;color:#75421e;font-weight:600}#budget-details[open] label{display:block;margin-top:12px}#priority .choice:has(:checked){box-shadow:inset 0 0 0 1px #b65b18}.choice:has(input[name="migration"]:checked){background:#fff1e0;box-shadow:inset 0 0 0 2px #ad5417}.offer .photo-choice{margin:0;padding:0;border:0;background:transparent;width:100%;display:block;cursor:pointer;border-radius:8px}.photo-choice img{display:block}.photo-choice:is(:hover,:focus-visible){outline:3px solid #b65b18;outline-offset:2px}.office-panel{border:1px solid #dfa579;border-left:4px solid #c46b25;border-radius:10px;padding:18px;background:#fff6eb}.office-panel legend{padding:0 6px}.office-panel details{margin-bottom:16px}.office-panel summary{cursor:pointer;font-weight:650}.office-panel p{margin:8px 0 14px}.offer{cursor:pointer}.offer:hover,.offer:focus-within{border-color:#b65b18;box-shadow:0 2px 10px #64350820}.offer details{cursor:auto}.offer summary{cursor:pointer}#receipt{margin:18px 0 24px}.quote-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;padding:12px 0;border-bottom:3px solid #d87b32}.quote-head span{font-size:.85rem;color:#575c58}.quote{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.quote td,.quote th{text-align:left;padding:12px 8px;vertical-align:top;border-bottom:1px solid #dedfdb;overflow-wrap:anywhere}.quote thead th{background:#f4f4f2;color:#555952;font-size:.84rem}.quote .amount{text-align:right;white-space:nowrap;overflow-wrap:normal;width:1%;padding-left:12px}.quote td small{margin-top:5px;line-height:1.45}.quote-sub{font-weight:600;background:#f8f8f6}.quote tfoot{background:#fff0df;font-size:1.12rem;font-weight:750}.quote tfoot td,.quote tfoot th{border-top:2px solid #c17030}.offer .price,.price{white-space:nowrap}@media(max-width:420px){.quote td,.quote th{padding:10px 5px}.quote .amount{padding-left:7px}.quote tfoot{font-size:1rem}}#start .choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#start .device{padding:0;text-align:left;overflow:hidden;display:flex;flex-direction:column;align-items:stretch}#start .device:is(:hover,:focus-visible){border-color:#b65b18;background:#fff7ef}#start .device-img{width:100%;aspect-ratio:1.55;object-fit:cover;display:block}.device-copy{padding:14px 18px 18px}.device-copy strong{font-size:1.35rem}.device-copy [role=listitem]{display:block;padding-left:1em;position:relative;font-size:.95rem;font-weight:400;margin-top:.35em}.device-copy [role=listitem]:before{content:"•";position:absolute;left:0;color:#a55318}.model-specs{padding-left:1.2em;margin:4px 0 8px;line-height:1.55}@media(max-width:580px){#start .choices{grid-template-columns:1fr}#start .device-img{aspect-ratio:1.9}}.surface-trio>.recommended,.surface-shortlist>.recommended{box-shadow:0 6px 21px #8f4b161c;background:#fffaf4}.surface-trio>.recommended h3,.surface-shortlist>.recommended h3{font-size:1.35rem}@media(min-width:780px){.cards.surface-trio{grid-template-columns:1fr 1.16fr 1fr;gap:14px;align-items:start;padding-top:10px}.surface-trio>.recommended{grid-column:2;grid-row:1;margin-top:-8px}.surface-trio>.offer:nth-child(2){grid-column:1;grid-row:1}.surface-trio>.offer:nth-child(3){grid-column:3;grid-row:1}}@media(max-width:779px){.cards.surface-trio{grid-template-columns:1fr}}.summary-title,#receipt{margin-inline:auto}.summary-title{text-align:center}#receipt{max-width:760px}nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));align-items:stretch}nav:has(button[hidden]){grid-template-columns:repeat(7,minmax(0,1fr))}nav button{min-width:0;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;gap:4px;padding:8px 2px;font-size:.86rem}nav button span{white-space:nowrap}nav button small{display:block;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.76rem;font-weight:400}@media(max-width:900px){nav,nav:has(button[hidden]){grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:480px){nav,nav:has(button[hidden]){grid-template-columns:repeat(2,minmax(0,1fr))}}.info-button{padding:0;width:24px;height:24px;border-radius:50%;background:#fff3e6;color:#87410d;border-color:#ac581d;font:italic bold 17px Georgia}#warranty-dialog{width:min(92vw,460px);border:none;border-radius:16px;padding:24px;color:inherit}#warranty-dialog::backdrop{background:#18202191}@media(min-width:780px){.cards.surface-trio{align-items:stretch;margin-top:36px}.surface-trio>.recommended{margin-top:-28px;align-self:stretch}.surface-trio>.offer{margin-bottom:0}.surface-trio>.offer .primary{margin-top:auto}}@media(min-width:901px){nav{grid-template-columns:repeat(7,minmax(0,1fr)) minmax(125px,1.23fr)}}@media(max-width:560px){nav,nav:has(button[hidden]){grid-template-columns:repeat(2,minmax(0,1fr))}}nav,nav:has(button[hidden]){display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}nav button{padding:9px 3px;display:grid;grid-template-rows:auto 1.45em;align-content:start;align-items:start;width:100%;justify-items:start}nav button span{white-space:normal;line-height:1.25;min-height:2.5em;text-align:left}nav button small{max-width:100%;min-width:0}nav button{grid-template-columns:minmax(0,1fr)}#wizard section+section:not([hidden]){margin-top:0}#wizard section.merged{margin-top:26px!important;padding-top:22px;border-top:1px solid #ddd}.integrated header,.integrated footer{display:none}.integrated body{background:transparent}.integrated main{max-width:none;padding:0;display:flow-root}.integrated .box{margin:0 0 12px}.integrated nav{margin-top:12px}.integrated .box h2{font-size:clamp(1.35rem,3vw,1.8rem)}@media(max-width:900px){nav,nav:has(button[hidden]){grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:590px){nav,nav:has(button[hidden]){grid-template-columns:repeat(2,minmax(0,1fr))}nav button span{min-height:1.25em}nav button{font-size:.8rem}} #contact-form .consent-label{display:flex;align-items:flex-start;gap:.45rem;margin-top:12px;padding:0;border:0;background:none;font-size:.80rem;font-weight:400;line-height:1.35}
+#contact-form .consent-label input{margin:.16rem 0 0;flex:none}
+#contact-form .privacy-note{display:block;font-size:.75rem;line-height:1.4;margin-top:5px}
+#skip-contact{background:none;border:0;box-shadow:none;padding:4px 0;color:inherit;text-decoration:underline;text-underline-offset:3px;font-size:.9rem;font-weight:400}
+#skip-contact:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#summary-footer{margin:8px 0 18px;font-size:.9rem}
+</style><main><header><strong>KIESDUSWIJZER</strong><h1>Welke computer past bij jou?</h1><p>Stel je werkplek samen en vergelijk de computers die bij je passen.</p></header>
+<aside class="box" id="contact-intro"><h2>PC-configurator</h2><p>Stel je desktop of laptop samen. Wil je hulp als je tussentijds stopt? Vul dan hieronder je contactgegevens in.</p><form id="contact-form"><div class="fields"><label>Naam<input id="contact-name" autocomplete="given-name" maxlength="100"></label><label>Achternaam<input id="contact-surname" autocomplete="family-name" maxlength="100"></label><label>E-mailadres<input id="contact-email" type="email" autocomplete="email" maxlength="254" required></label><label>Telefoonnummer<input id="contact-phone" type="tel" autocomplete="tel" maxlength="32"></label></div><label class="consent-label"><input id="contact-ok" type="checkbox" required><span id="consent-text">Ja, de winkel mag mij één keer mailen over mijn computerkeuze als ik de keuzehulp niet afmaak.</span></label><small class="privacy-note"><span id="privacy-text">Met je toestemming ontvangt de winkel je contactgegevens en ingevulde keuzes.</span> <a id="privacy-link" hidden target="_blank" rel="noopener noreferrer">Privacyverklaring</a></small><p id="contact-status" role="status"></p><div class="actions"><button class="primary">Opslaan en starten</button><button type="button" id="skip-contact">Verder zonder gegevens</button></div></form></aside><div id="follow-controls" hidden><button type="button" id="withdraw">Toestemming intrekken</button><span id="follow-status" role="status"></span></div><nav hidden aria-label="Stappen van de PC-configurator"><button type="button"></button><button type="button"></button><button type="button"></button><button type="button"></button><button type="button"></button><button type="button"></button><button type="button"></button></nav><aside class="box" id="start" hidden><h2 tabindex="-1">Zoek je een desktop of een laptop?</h2><div class="choices"><button type="button" class="device" data-type="desktop"><img class="device-img" src="beelden/keuze-desktop.png" alt="Desktop met losse monitor, toetsenbord en muis op een houten bureau"><span class="device-copy"><strong>Desktop →</strong><span role="list"><span role="listitem">Vaste werkplek met een losse computer</span><span role="listitem">Gebruik je eigen scherm of kies er een bij</span><span role="listitem">Toetsenbord en muis los te kiezen</span></span></span></button><button type="button" class="device" data-type="laptop"><img class="device-img" src="beelden/keuze-laptop.png" alt="Open laptop op hetzelfde houten bureau"><span class="device-copy"><strong>Laptop →</strong><span role="list"><span role="listitem">Scherm, toetsenbord en touchpad ingebouwd</span><span role="listitem">Werkt ook op de accu, handig voor onderweg</span><span role="listitem">Keuze uit compact, middenmaat of groot scherm</span></span></span></button></div></aside>
+<aside class="box" id="setup" hidden><h2 tabindex="-1">Wat heb je al op je werkplek?</h2><p>Kies wat je nodig hebt.</p><fieldset><legend>Beeldscherm</legend><div class="choices" id="monitor"></div></fieldset><fieldset><legend>Toetsenbord en muis</legend><div class="choices" id="peripherals"></div></fieldset><div class="actions"><button type="button" id="to-start">← Type computer</button><button type="button" class="primary" id="to-wizard">Volgende stap →</button></div></aside>
+
+<form hidden novalidate id="wizard" class="box"><section><h2 tabindex="-1">Hoe wil je dat we je helpen kiezen?</h2><fieldset><div class="choices" id="priority"><label class="choice"><input type="radio" name="priority" value="advice" checked><span class="art" aria-hidden="true">★</span><span><b>Help me de beste koop te vinden</b><small>Ik wil een goede balans tussen prijs en wat de computer kan.</small></span></label><label class="choice"><input type="radio" name="priority" value="price"><span class="art" aria-hidden="true">€</span><span><b>Houd het zo voordelig mogelijk</b><small>Laat de goedkoopste computer zien die mijn dagelijkse taken aankan.</small></span></label></div></fieldset><details id="budget-details"><summary>Ik heb een maximumbedrag in gedachten</summary><label for="budget"><b>Mijn maximale prijs</b></label><small>Bij desktops telt de gekozen werkplek mee in dit bedrag. Extra’s kies je later.</small><input type="number" min="1" step="any" id="budget" placeholder="Bijv. 500"></details></section><section hidden><h2 tabindex="-1">Wat doe je op je computer?</h2><p>Kies alles wat je herkent.</p><div id="uses" class="choices"></div><p id="error" role="alert"></p></section>
+<section hidden><h2 tabindex="-1">Wat vind je handig op je laptop?</h2><p>Kies wat je graag wilt. We tonen eerst de computers die de meeste wensen vervullen. Geen voorkeur? Ga gerust verder.</p><div id="features" class="choices"></div></section><section hidden><h2 tabindex="-1">Welk schermformaat past bij jou?</h2><fieldset><legend>Kies wat het beste bij je past.</legend><div class="choices" id="places"></div><div class="sizes"><figure data-size="travel"><svg viewBox="0 0 220 145" aria-hidden="true"><rect x="32.391088012146184" y="34.189974013664454" width="155.21782397570763" height="90.81002598633555" rx="5" fill="#323638"/><rect x="36.391088012146184" y="38.189974013664454" width="147.21782397570763" height="82.81002598633555" fill="#f3bf97"/><path d="M36.391088012146184,121 L183.60891198785382,38.189974013664454" stroke="#773c18" stroke-width="2" stroke-dasharray="4 3"/><path d="M32.391088012146184,126 h155.21782397570763 l8,7 h-171.21782397570763 Z" fill="#585d60"/><path d="M41.391088012146184,121 v-74 h105 v74 Z" fill="#fff" fill-opacity=".72" stroke="#61676a" stroke-dasharray="4 2"/><text x="52.391088012146184" y="104" fill="#36393b" font-size="16">½ A4</text></svg><figcaption><b>13,3 inch</b><small>33,8 cm diagonaal</small></figcaption></figure><figure data-size="both"><svg viewBox="0 0 220 145" aria-hidden="true"><rect x="28.516934749627566" y="29.831551593331014" width="162.96613050074487" height="95.16844840666899" rx="5" fill="#323638"/><rect x="32.516934749627566" y="33.831551593331014" width="154.96613050074487" height="87.16844840666899" fill="#f3bf97"/><path d="M32.516934749627566,121 L187.48306525037242,33.831551593331014" stroke="#773c18" stroke-width="2" stroke-dasharray="4 3"/><path d="M28.516934749627566,126 h162.96613050074487 l8,7 h-178.96613050074487 Z" fill="#585d60"/><path d="M37.516934749627566,121 v-74 h105 v74 Z" fill="#fff" fill-opacity=".72" stroke="#61676a" stroke-dasharray="4 2"/><text x="48.516934749627566" y="104" fill="#36393b" font-size="16">½ A4</text></svg><figcaption><b>14,0 inch</b><small>35,6 cm diagonaal</small></figcaption></figure><figure data-size="desk"><svg viewBox="0 0 220 145" aria-hidden="true"><rect x="19.661727292442137" y="19.869443203997406" width="180.67654541511573" height="105.1305567960026" rx="5" fill="#323638"/><rect x="23.661727292442137" y="23.869443203997406" width="172.67654541511573" height="97.1305567960026" fill="#f3bf97"/><path d="M23.661727292442137,121 L196.33827270755785,23.869443203997406" stroke="#773c18" stroke-width="2" stroke-dasharray="4 3"/><path d="M19.661727292442137,126 h180.67654541511573 l8,7 h-196.67654541511573 Z" fill="#585d60"/><path d="M28.661727292442137,121 v-74 h105 v74 Z" fill="#fff" fill-opacity=".72" stroke="#61676a" stroke-dasharray="4 2"/><text x="39.66172729244214" y="104" fill="#36393b" font-size="16">½ A4</text></svg><figcaption><b>15,6 inch</b><small>39,6 cm diagonaal</small></figcaption></figure></div><small>We vergelijken ook schermen die iets kleiner of groter zijn. Alle schermen zijn op dezelfde schaal getekend. Het witte vlak is een half A4’tje, liggend. De stippellijn geeft de schermdiagonaal aan.</small></fieldset></section>
+<section hidden><h2 tabindex="-1">Jouw laptopadvies</h2><p>De prijzen komen uit de catalogus van de winkel. De leeftijd wordt berekend vanaf de laatste levering van de modelserie, voor zover bekend.</p><div id="results"></div></section>
+<section hidden><h2 tabindex="-1">Wil je verder werken zoals je gewend bent?</h2><div class="empty-model"><p>Kies eerst je nieuwe computer.</p><button class="choose-model" type="button">Bekijk de computers →</button></div><div class="model-content"><p><strong>Ik zet de inhoud van je oude schijf één op één over naar je nieuwe computer.</strong> Je nieuwe computer krijgt daarmee als het ware een kloon van je oude. Je bestanden, geïnstalleerde programma’s en instellingen gaan mee.</p><p>Stel je voor: je zet je oude computer uit en je nieuwe aan. Je herkent je bureaublad, je vindt je documenten in dezelfde mappen en je opent je vertrouwde programma’s. Soms moet je op de nieuwe computer opnieuw inloggen of een programma opnieuw activeren.</p><p><strong id="transfer-estimate">Gemiddeld 3 uur à € 72,60 per uur, dus circa € 217,80.</strong> Je betaalt achteraf voor de werkelijk gewerkte uren. Hoeveel tijd het kost, hangt af van je wensen.</p><fieldset><legend>Wil je dat ik je gegevens overzet?</legend><div class="choices"><label class="choice"><input type="radio" name="migration" value="ja" checked><span class="art" aria-hidden="true">⇄</span><span><b>Ja, graag overzetten</b><small>Gemiddeld € 217,80 · achteraf op basis van gewerkte uren</small></span></label><label class="choice"><input type="radio" name="migration" value="nee"><span class="art" aria-hidden="true">○</span><span><b>Nee, ik regel het zelf</b><small>Geen kosten voor gegevensoverdracht</small></span></label></div></fieldset></div></section><section hidden><h2 tabindex="-1">Maak je computer compleet</h2><div class="empty-model"><p>Kies eerst een computer om hier je extra’s te kiezen.</p><button type="button" class="choose-model">Bekijk de computers →</button></div><div class="model-content" hidden><p id="picked"></p><p id="fixed-memory" hidden></p><fieldset id="memory-choice"><legend>Werkgeheugen</legend><p>Meer geheugen is handig als je veel programma’s tegelijk gebruikt.</p><div id="ram" class="choices"></div></fieldset><fieldset><legend>SSD-opslag</legend><p>Een grotere SSD geeft je meer ruimte voor foto’s, video’s en bestanden.</p><div id="ssd" class="choices"></div></fieldset><fieldset><legend>Servicegarantie <button type="button" class="info-button" aria-label="Uitleg over servicegarantie" aria-haspopup="dialog" id="warranty-info">i</button></legend><dialog id="warranty-dialog" aria-labelledby="warranty-title"><h3 id="warranty-title">Wat valt onder de servicegarantie?</h3><p>De servicegarantie dekt defecten die ontstaan bij normaal gebruik. Defecten door overmatig gebruik vallen erbuiten.</p><p><strong>Voor de accu geldt altijd 3 maanden servicegarantie.</strong> Een langere looptijd voor de computer geldt dus ook alleen voor de overige onderdelen.</p><p>Je wettelijke garantie blijft gelden.</p><button type="button" class="primary" id="close-info">Sluiten</button></dialog><div class="choices" id="warranty"></div></fieldset><fieldset class="office-panel"><legend>Office voor deze computer</legend><details><summary>Welk Office-pakket past bij mij en kan mijn licentie mee?</summary><p><strong>Gebruik je Word, Excel of Outlook?</strong> Met Office 2024 Professional kies je voor een eenmalige aankoop. Microsoft 365 Personal is een abonnement voor één persoon. De getoonde prijs geldt voor één jaar.</p><p>Is je huidige licentie aan je oude computer gebonden, dan heb je voor deze computer een nieuwe licentie nodig. Ook na het klonen moet Office op de nieuwe computer geactiveerd kunnen worden.</p><p>Heb je al een actief Microsoft 365 Personal-abonnement? Kies dan ‘Geen nieuw Office-pakket’ en meld je op de nieuwe computer aan met je Microsoft-account. Een los gekochte Office-licentie kun je soms overzetten. Twijfel je? Vermeld het bij je aanvraag, dan kijk ik met je mee.</p></details><div class="choices" id="software"></div></fieldset><fieldset><legend>Accessoires · indicatieprijzen</legend><div class="choices" id="extras"></div></fieldset><p class="total" id="subtotal" aria-live="polite"></p></div></section>
+<section hidden><h2 tabindex="-1" class="summary-title">Samenvatting</h2><div class="empty-model"><p>Kies eerst een computer om hier je samenstelling te bekijken.</p><button type="button" class="choose-model">Bekijk de computers →</button></div><div class="model-content" hidden><p id="summary-intro" hidden></p><div id="receipt"></div><p id="summary-footer" hidden></p><details id="kdw-share"><summary>Bewaar of deel je samenstelling</summary><label>Link <input id="kdw-share-link" type="url" readonly></label></details><div id="summary-request"><fieldset id="summary-contact"><legend>Jouw contactgegevens</legend><p>Ik gebruik deze gegevens om je aanvraag te beantwoorden en de beschikbaarheid en prijs te bevestigen.</p><div class="fields"><label>Naam<input id="request-name" autocomplete="given-name" maxlength="100"></label><label>Achternaam<input id="request-surname" autocomplete="family-name" maxlength="100"></label><label>E-mailadres<input id="request-email" autocomplete="email" type="email" maxlength="254" required></label><label>Telefoonnummer<input id="request-phone" type="tel" autocomplete="tel" maxlength="32"></label></div></fieldset><label for="message">Vraag of opmerking</label><textarea rows="3" maxlength="2000" id="message"></textarea><p id="request-info"></p><div class="actions"><button type="button" class="primary" id="order">Beschikbaarheid opvragen</button><button type="button" id="consult">Keuze voorleggen voor overleg</button></div><p id="request-status" role="status" tabindex="-1"></p></div><details id="summary-copy"><summary>Kopieer je samenstelling</summary><textarea id="copytext" readonly rows="8"></textarea></details></div></section>
+<div class="actions"><button type="button" id="back" hidden>Vorige stap</button><button class="primary" id="next">Volgende stap →</button></div></form><footer>Wij wijzen je de weg. Jij kiest wijzer.</footer></main>
+<script src="teksten.js?v=3.8.2"></script>
+<script src="thema34.js?v=3.8.2"></script>
+<script src="advies34.js?v=3.8.2"></script>
+<script>
+kdwInitStyle(tcaConfig.style||{});
+const productImage=id=>images[id];
+const activities=[
+ ['game','🎮','Gamen','Bijvoorbeeld Minecraft, De Sims of Fortnite.'],
+ ['web','🌐','Internetten en mailen','Nieuws lezen, bankieren en e-mailen.'],
+ ['office','📄','Werken en leren','Verslagen schrijven en rekenen in Excel.'],
+ ['calls','🎥','Videobellen','Familie spreken of vergaderen via Teams.'],
+ ['tabs','🗂️','Veel tegelijk doen','Veel tabbladen en programma’s openhouden.'],
+ ['photo','📷','Foto’s bewerken','Fotoalbums maken en kleuren aanpassen.'],
+ ['video','🎬','Video’s monteren','Filmpjes knippen, bewerken en exporteren.']
+];
+const places=[["travel","🎒","13,3 inch · Onderweg","Een kleine laptop past makkelijker in je tas."],["both","🏠","14 inch · Allround","Een middenmaat voor thuis en onderweg."],["desk","🖥️","15,6 inch · Aan tafel","Een groot scherm geeft meer overzicht."],["unknown","?","Ik weet het niet","Bekijk wat past bij je gebruik en budget."]];
+const safe=value=>String(value).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+function choices(id,items,type){
+ const group=id==='features'?(items[0]?.[0]==='wifi'?'desktop_features':'laptop_features'):id;
+ items=items.map(([value,icon,title,desc])=>[value,icon,tcaOption(group,value,'title',title),tcaOption(group,value,'description',desc)]);
+
+ document.getElementById(id).innerHTML=items.map(([value,icon,title,desc])=>`<label class="choice"><input type="${type}" name="${id}" value="${value}" ${value==='both'?'checked':''}><span class="art" aria-hidden="true">${icon}</span><span><b>${safe(title)}</b><small>${safe(desc)}</small></span></label>`).join('');
+}
+choices('uses',[...activities.filter(a=>a[0]!=='game'),activities.find(a=>a[0]==='game')],'checkbox');choices('places',places,'radio');
+for(const label of document.querySelectorAll('#places label')){
+ const figure=document.querySelector('[data-size="'+label.querySelector('input').value+'"]');
+ if(figure)label.append(figure);
+}
+document.querySelector('.sizes').remove();
+// Demo inventory: name, screen inches, memory GB, storage GB, editing tier, price EUR.
+const features=[
+ [
+  "touch",
+  "👆",
+  "Touchscreen",
+  "Bedien je laptop ook door het scherm aan te raken."
+ ],
+ [
+  "light",
+  "💡",
+  "Verlicht toetsenbord",
+  "Zie de toetsen ook als je ’s avonds typt."
+ ],
+ [
+  "num",
+  "🔢",
+  "Apart cijferblok",
+  "Voer bedragen in met de cijfers rechts op het toetsenbord."
+ ],
+ [
+  "usb",
+  "🔌",
+  "Opladen via USB-C",
+  "Gebruik een geschikte USB-C-lader voor je laptop."
+ ],
+ [
+  "finger",
+  "👆",
+  "Vingerafdruklezer",
+  "Meld je aan met je vinger."
+ ],
+ [
+  "mat",
+  "🌤️",
+  "Mat scherm",
+  "Minder spiegeling als je bij een raam werkt."
+ ]
+];
+choices('features',features,'checkbox');
+const source=JSON.parse(window.frameElement?.dataset.tca||'[]');
+const productById=new Map(source.map(product=>[String(product.id),product]));
+const kdwDisplayType=tcaConfig.mode==='demo'?'all':tcaConfig.style?.device;
+if(['desktop','laptop'].includes(kdwDisplayType)){
+ document.querySelectorAll('.device').forEach(button=>button.hidden=button.dataset.type!==kdwDisplayType);
+}
+const optionalHint=document.createElement('p');
+optionalHint.textContent='Weet je het niet? Sla de opties over. Je krijgt advies op basis van je gebruik en budget.';
+document.querySelector('#features').before(optionalHint);
+const laptopCatalog=[],desktops=[],hardware={},lastDelivery={},images={},preferred=new Set(),surfaces=new Set(),examples=new Set();
+for(const x of source){const id=x.id; hardware[id]=[x.cpu];lastDelivery[id]=x.date;images[id]=safe(x.image);if(x.surface)surfaces.add(id);if(x.preferred??x.surface)preferred.add(id);if(x.demo)examples.add(id);
+(x.type==='desktop'?desktops:laptopCatalog).push([x.name,x.size,x.ram,x.ssd,x.tier,x.price,x.gpu||null,x.features,id,x.maxram,x.maxssd]);}
+const form=document.getElementById('wizard'), sections=[...form.querySelectorAll('section')], next=document.querySelector('#next'), back=document.querySelector('#back'), budget=document.querySelector('#budget');
+
+
+
+
+
+
+tcaStaticTexts(sections);
+const desktopFeatures=[['wifi','📶','Wifi','Draadloos verbinden met je netwerk.'],['compact','▣','Kleine behuizing','Neemt weinig plek in op je bureau.'],['dual','🖥️','Twee schermen aansluiten','Handig om documenten naast elkaar te zetten.'],['expand','⊞','Ruimte voor uitbreiding','Meer ruimte in de kast voor extra onderdelen.']];
+let catalog=laptopCatalog,step=0,desktop=false,device=null;
+const nav=document.querySelector('nav'),start=document.querySelector('#start'),setup=document.querySelector('#setup');
+const equipment=()=>['monitor','peripherals'].map(id=>document.querySelector('#'+id+' input:checked')?.value).filter(Boolean);
+const kits={screen:['24 inch beeldscherm',119],mouse:['Draadloze muis',19],keyboard:['Extern toetsenbord',29],set:['Toetsenbord en draadloze muis',48]};
+function workLines(){return desktop?equipment().filter(id=>kits[id]).map(id=>kits[id]):[]}
+function page(where){
+ start.hidden=where!=='start';setup.hidden=where!=='setup';form.hidden=where!=='wizard';nav.hidden=false;
+ if(where!=='wizard'){step=-1;refreshNav()}
+ if(where!=='wizard')document.querySelector('#'+where+' h2').focus();
+}
+function configure(type){
+ if(device!==type){
+ device=type;desktop=type==='desktop';model=undefined;catalog=desktop?desktops:laptopCatalog;
+ choices('features',desktop?desktopFeatures:features,'checkbox');
+ const available=accessories.filter(a=>!desktop||!['muis','toets','scherm','hoes'].includes(a[0]));
+ choices('extras',available.map(([id,label,price])=>[id,'＋',label,money(price)]),'checkbox');
+ sections[2].querySelector('h2').textContent=desktop?tcaHeading('desktop_features','Wat vind je handig op je desktop?'):tcaHeading('laptop_features','Wat vind je handig op je laptop?');
+ sections[4].querySelector('h2').textContent=desktop?tcaHeading('desktop_advice','Jouw desktopadvies'):tcaHeading('laptop_advice','Jouw laptopadvies');
+ sections[4].querySelector('p').textContent='Prijzen zijn inclusief btw. De leeftijd is berekend vanaf de laatste levering van het model, als die datum bekend is.';
+
+ }
+ if(desktop)page('setup');else {page('wizard');show(0)}
+}
+document.querySelectorAll('.device').forEach(b=>b.onclick=()=>configure(b.dataset.type));
+document.querySelector('#to-start').onclick=()=>page('start');
+
+document.querySelector('#to-wizard').onclick=()=>{page('wizard');show(0)};
+
+const route=[-1,0,2,4,5,6,7];
+const crumbs=[...nav.querySelectorAll('button')];
+function refreshNav(){
+ const labels=name=>Array.from(form.querySelectorAll('[name="'+name+'"]:checked')).map(el=>el.closest('label').querySelector('b')?.textContent||el.value);
+ const short=items=>items.length?items[0]+(items.length>1?' +'+(items.length-1):''):'';
+ const extraChoices=[...labels('software').filter(x=>x!=='Geen nieuw Office-pakket'),...labels('extras'),...labels('warranty')];
+ const details=[
+  device?(desktop?'Desktop':'Laptop'):'',
+  [short(labels('uses')),form.elements.priority.value==='price'?'Voordelig':'Beste koop',budget.value?'€ '+budget.value:''].filter(Boolean).join(' · '),
+  [desktop?'':labels('places')[0]?.split(' · ')[0],short(labels('features'))].filter(Boolean).join(' · '),
+  model?.[0]||'',model?(form.elements.migration.value==='ja'?'Klonen':'Zelf regelen'):'',
+  model?short(extraChoices):'',model?document.querySelector('.quote tfoot .amount')?.textContent||'':''
+ ];
+ const titles=['Computer','Voorkeur & gebruik',desktop?'Opties':'Opties & formaat','Advies','Overzetten','Extra’s','Samenvatting'];
+ crumbs.forEach((b,i)=>{
+  const title=document.createElement('span'),detail=document.createElement('small');
+  title.textContent=(i+1)+' · '+titles[i];detail.textContent=device?details[i]:'';
+  b.replaceChildren(title,detail);b.title=[title.textContent,detail.textContent].filter(Boolean).join(' — ');
+  b.disabled=!device&&i>0;
+  b.classList.toggle('current',route[i]===step);
+  if(route[i]===step)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');
+ });
+}
+crumbs.forEach((button,i)=>button.addEventListener('click',()=>{
+ if(i===0){page('start');return}
+ page('wizard');show(route[i]);
+}));
+document.querySelectorAll('.choose-model').forEach(button=>button.onclick=()=>show(4));
+function show(index){
+ if(index>=4 && !budget.validity.valid){document.getElementById('budget-details').open=true;show(0);budget.reportValidity();return}
+ if(index>=4){
+  const matches=advise();
+  if(model&&!matches.includes(model))model=undefined;
+  document.querySelectorAll('.model-content').forEach(el=>el.hidden=!model);
+  document.querySelectorAll('.empty-model').forEach(el=>el.hidden=Boolean(model));
+  if(model)updateSummary();
+ }
+ step=index;
+ sections.forEach((section,i)=>{
+  const merged=(index===0&&i===1)||(index===2&&i===3&&!desktop);
+  section.hidden=i!==index&&!merged;
+  section.classList.toggle('merged',merged);
+ });
+ refreshNav();
+ next.hidden=index===4||index===7||(index>=5&&!model);next.textContent=index===6?'Naar samenvatting →':index===2?'Bekijk mijn advies →':'Volgende stap →';
+ back.hidden=false;back.textContent='← Vorige stap';
+ sections[index].querySelector('h2').focus();if(window.parent!==window)parent.postMessage({type:'tca-step'},location.origin);
+}
+
+
+function processorDetails(id){
+ const result=[(examples.has(id)?'Processor (voorbeeld): ':'Processor: ')+hardware[id][0]];
+ const date=lastDelivery[id];
+ if(typeof date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(date))return result;
+ const end=new Date(date+'T00:00:00Z'),now=new Date();
+ if(!Number.isFinite(end.getTime())||end.toISOString().slice(0,10)!==date||end>now)return result;
+ const months=(now.getFullYear()-end.getUTCFullYear())*12+now.getMonth()-end.getUTCMonth()-(now.getDate()<end.getUTCDate()?1:0);
+ const years=Math.floor(months/12);
+ const duration=years>0?years+' jaar':months<1?'minder dan een maand':months===1?'1 maand':months+' maanden';
+ result.push('Sinds laatste levering: '+duration+' ('+date.split('-').reverse().join('-')+')');
+ return result;
+}
+function specList(ram,ssd,gpu,size,id){
+ const lines=[...processorDetails(id),size&&('Scherm: '+String(size).replace('.',',')+' inch'),'Werkgeheugen: '+ram+' GB','SSD-opslag: '+capacityText(ssd,true),gpu&&('Videokaart: '+gpu),...kdwProductDetails(productById.get(String(id)))];
+ return '<ul class="model-specs">'+lines.filter(Boolean).map(line=>'<li>'+safe(line)+'</li>').join('')+'</ul>';
+}
+function kdwConstraints(){
+ const fields=new FormData(form);
+ return {type:desktop?'desktop':'laptop',uses:fields.getAll('uses'),features:fields.getAll('features'),
+  place:desktop?'':fields.get('places'),budget:budget.value,kit:workLines().reduce((sum,line)=>sum+line[1],0)};
+
+}
+function explainAdvice(matches,ranked,constraints){
+ const result=document.querySelector('#results');
+ if(matches.length===1){
+  const note=document.createElement('p');
+  note.textContent=ranked.length===1?'Dit is het enige model dat binnen je budget aan de gekozen eisen voldoet.':'Dit model past bij de gekozen eisen en je budget.';
+  result.prepend(note);
+ }
+ if(matches.length>1){
+  const cheapest=ranked.reduce((low,row)=>row[5]<low[5]?row:low,ranked[0]);
+  const comparison=document.createElement('details');
+  comparison.className='kdw-feedback';
+  const heading=document.createElement('summary');
+  heading.textContent='Vergelijk prijs, scherm, geheugen en opslag';
+  const list=document.createElement('ul');
+  for(const row of matches){
+   const item=document.createElement('li');
+   const delta=row[5]-cheapest[5];
+   const diff=delta?' · '+kdwMoney(delta)+' extra ten opzichte van '+cheapest[0]:' · Laagste prijs binnen je selectie';
+   item.textContent=[row[0],kdwMoney(row[5]+constraints.kit),row[1]?row[1]+' inch':'',row[2]+' GB RAM',row[3]+' GB SSD'].filter(Boolean).join(' · ')+diff;
+   list.append(item);
+  }
+  comparison.append(heading,list);
+  result.append(comparison);
+ }
+ if(constraints.place==='unknown'&&matches.length){
+  const hint=document.createElement('p');
+  hint.textContent='Formaatadvies: '+(matches[0][1]<14?'een compact scherm is makkelijk mee te nemen.':matches[0][1]<15?'een middenmaat biedt ruimte voor dagelijks gebruik en past nog goed in een tas.':'een groter scherm geeft meer overzicht aan tafel.');
+  result.append(hint);
+ }
+ const examined=source.filter(product=>product.type===constraints.type);
+ if(!matches.length&&examined.length){
+  const failures=examined.map(product=>({product,reasons:kdwChecks(product,constraints)}));
+  const closest=failures.filter(x=>x.reasons.length).sort((a,b)=>a.reasons.length-b.reasons.length||a.product.price-b.product.price)[0];
+  if(closest){const reason=document.createElement('p');reason.textContent='Dichtstbijzijnde optie: '+closest.product.name+'. Controleer: '+closest.reasons.join(', ')+'.';result.append(reason);}
+ }
+
+}
+function desktopAdvice(){
+ const d=new FormData(form),wants=d.getAll('features');
+ const constraints=kdwConstraints();
+ const kit=constraints.kit;
+ const score=r=>wants.filter(k=>r[7].includes(k)).length;
+ const cheap=d.get('priority')==='price';
+ const ranked=desktops.filter(row=>!kdwChecks(productById.get(String(row[8])),constraints).length)
+ .sort((a,b)=>(cheap?a[5]-b[5]:0)||score(b)-score(a)||a[5]-b[5]);
+ const pick=!cheap&&ranked.find(r=>preferred.has(r[8]));
+ const matches=(pick?[pick,...ranked.filter(r=>r!==pick)]:ranked).slice(0,3);
+ document.querySelector('#results').innerHTML=matches.length?'<div class="cards '+(pick?(matches.length===3?'surface-trio':'surface-shortlist'):'')+'">'+matches.map(r=>'<article class="offer '+(pick===r?'recommended':'')+'">'+(pick===r?'<span class="recommend-label">Onze prijs-kwaliteitkeuze</span>':'')+'<img class="product-photo" src="'+productImage(r[8])+'" alt=""><h3>'+safe(r[0])+'</h3>'+(examples.has(r[8])?'<small>Voorbeeldmodel</small>':'')+'<b class="price">'+money(r[5]+kit)+'</b><small>'+ (kit?'Desktop '+money(r[5])+' + werkplek '+money(kit):'Desktop met je eigen scherm en randapparatuur')+'</small>'+specList(r[2],r[3],r[6],0,r[8])+'<small>'+desktopFeatures.filter(f=>r[7].includes(f[0])).map(f=>f[2]).join(' · ')+'</small><button type="button" class="primary" data-model="'+desktops.indexOf(r)+'">Kies deze desktop →</button></article>').join('')+'</div>':'<p>Geen passende desktop binnen deze selectie. Pas je budget, werkplek, gebruik of antwoorden aan.</p>';
+ explainAdvice(matches,ranked,constraints);
+ return matches;
+}
+function advise(){
+ if(desktop)return desktopAdvice();
+ const selected=new Set(new FormData(form).getAll('uses'));
+ const constraints=kdwConstraints();
+ const place=form.elements.places.value, target={travel:13.3,both:14,desk:15.6}[place];
+ const distance=size=>target?Math.abs(size-target):0;
+ const cap=budget.value?Number(budget.value):Infinity;
+ const sizeGroup=inches=>inches<14?0:inches<15?1:2;
+ const wanted=new FormData(form).getAll('features');
+ const touch=wanted.includes('touch');
+ const suitable=catalog.filter(row=>!kdwChecks(productById.get(String(row[8])),{...constraints,budget:0}).length);
+ 
+ const count=row=>wanted.filter(key=>row[7].includes(key)).length;
+ const labels=(keys)=>features.filter(([id])=>keys.includes(id)).map(item=>safe(item[2])).join(', ');
+ function comparison(available){
+  if(!wanted.length)return '';
+  const present=wanted.filter(id=>available.includes(id)),missing=wanted.filter(id=>!available.includes(id));
+  return '<div><b>'+present.length+' van '+wanted.length+' wensen</b>'+(present.length?'<small>Aanwezig: '+labels(present)+'</small>':'')+(missing.length?'<small>Ontbreekt: '+labels(missing)+'</small>':'')+'</div>';
+ }
+ const economical=form.elements.priority.value==="price";
+ const ranked=suitable.filter(row=>row[5]<=cap).sort((a,b)=>(economical?a[5]-b[5]:0)||count(b)-count(a)||distance(a[1])-distance(b[1])||a[5]-b[5]);
+ const bestPick=!economical&&ranked.find(row=>preferred.has(row[8]));
+ let matches=(bestPick&&!economical?[bestPick,...ranked.filter(row=>row!==bestPick)]:ranked).slice(0,3);
+ if(touch&&matches.length){
+  const other=ranked.find(r=>r[1]!==matches[0][1]);
+  if(other&&!matches.includes(other))matches[matches.length-1]=other;
+ }
+ const why=selected.has('game')?'Een aparte videokaart helpt bij 3D-games. Welke instellingen soepel spelen, hangt af van het spel.':selected.has('video')?'Geschikt voor videobewerking.':selected.has('photo')?'Genoeg geheugen en opslag om fotoalbums te bewerken.':selected.has('tabs')?'Ruim geheugen om tussen programma’s en tabbladen te wisselen.':selected.has('calls')?'Geschikt om te videobellen en ondertussen aantekeningen te maken.':selected.has('office')?'Geschikt voor documenten, spreadsheets en je browser.':'Geschikt voor mail, internetbankieren en dagelijks gebruik.';
+ document.querySelector('#results').innerHTML=matches.length?`<p>${matches.length} passende ${matches.length===1?'laptop':'laptops'} binnen je selectie.</p><div class="cards ${bestPick&&!economical?(matches.length===3?'surface-trio':'surface-shortlist'):''}">${matches.map(([name,size,ram,ssd,t,price,gpu,available,id])=>`<article class="offer ${(economical?matches[0][8]===id:bestPick?.[8]===id)?'recommended':''}"><button type="button" class="photo-choice" data-model="${catalog.findIndex(row=>row[8]===id)}" aria-label="Kies ${safe(name)}"><img class="product-photo" src="${productImage(id)}" alt="${safe(name)}"></button>${economical&&matches[0][8]===id?'<span class="recommend-label">Laagste prijs voor jouw gebruik</span>':!economical&&bestPick?.[8]===id?'<span class="recommend-label">Onze prijs-kwaliteitkeuze</span>':''}<h3>${safe(name)}</h3><b class="price">${money(price)}</b><p>${bestPick?.[8]===id?'Je krijgt een '+String(size).replace('.',',')+'-inch scherm voor '+money(price)+'. '+(target===14&&size===13.5?'Het scherm is een halve inch kleiner dan je voorkeur.':''):why}</p>${comparison(available)}<small>${String(size).replace('.',',')} inch · ${target&&!touch&&sizeGroup(size)!==sizeGroup(target)?'Aangrenzende maat · ':''}${size<14?'Compact voor onderweg':size===14?'Middenmaat voor thuis en onderweg':'Groot scherm voor aan tafel'}</small>${specList(ram,ssd,gpu,size,id)}<details><summary>Uitvoering en opties</summary>${features.filter(([key])=>available.includes(key)).map(item=>item[2]).join(' · ')||'Standaarduitvoering'}</details><button type="button" class="primary" data-model="${catalog.findIndex(row=>row[8]===id)}">Kies deze laptop →</button></article>`).join('')}</div>`:!suitable.length?'<p>Er is momenteel geen geprijsde laptop die aan deze combinatie voldoet. Pas je gebruik, opties, schermformaat of antwoorden aan.</p>':`<p>Voor jouw gebruik begint het aanbod bij <b>€ ${Math.min(...suitable.map(row=>row[5]))}</b>. Pas je budget aan om de modellen te bekijken.</p>`;
+ explainAdvice(matches,ranked,constraints);
+ return matches;
+}
+const warrantyDialog=document.getElementById('warranty-dialog');
+document.getElementById('warranty-info').onclick=()=>warrantyDialog.showModal();
+document.getElementById('close-info').onclick=()=>warrantyDialog.close();
+const guarantees=[["basis","6 maanden servicegarantie",0],["jaar","1 jaar servicegarantie",69]].map(([id,label,price])=>[id,tcaOption('warranty',id,'title',label),price]);
+const accessories=[["muis","Draadloze muis",19],["hoes","Beschermhoes op laptopmaat",25],["toets","Extern toetsenbord",29],["scherm","24 inch beeldscherm",119],["1TB Externe HDD","1TB Externe HDD",149],["1TB Externe SSD","1TB Externe SSD",175]].map(([id,label,price])=>[id,tcaOption('extras',id,'title',label),price]);
+const money=value=>'€ '+value.toLocaleString('nl-NL',{minimumFractionDigits:Number.isInteger(value)?0:2,maximumFractionDigits:2});
+choices('warranty',guarantees.map(([id,label,price])=>[id,'🛡️',label,price?' + '+money(price):'Inbegrepen']),'radio');
+form.elements.warranty.value='basis';
+choices('extras',accessories.map(([id,label,price],i)=>[id,['🖱️','💼','⌨️','🖥️','▤','▤'][i],label,'+ '+money(price)]),'checkbox');
+const software=[["geen","Geen nieuw Office-pakket",0],["office-2024-pro","Office 2024 Professional",299],["office-365-personal","Office 365 Personal · 1 jaar",99.95]].map(([id,label,price])=>[id,tcaOption('software',id,'title',label),price]);
+choices('software',software.map(([id,title,price])=>[id,'▤',title,price?money(price):'Geen meerprijs']),'radio');form.elements.software.value='geen';
+choices('monitor',[['none','✓','Eigen beeldscherm','Geen meerprijs'],['screen','🖥️','24 inch beeldscherm','+ € 119']],'radio');
+choices('peripherals',[['none','✓','Eigen toetsenbord en muis','Geen meerprijs'],['set','⌨️','Toetsenbord en muis','+ € 48'],['mouse','🖱️','Alleen een muis','+ € 19'],['keyboard','⌨️','Alleen een toetsenbord','+ € 29']],'radio');
+for(const id of ['monitor','peripherals']) document.querySelector('#'+id+' input').checked=true;
+let model;
+const memoryPrices=[[8,0],[16,75],[32,145]];
+const diskPrices=[[256,0],[512,78],[1024,146],[2048,285]];
+const capacityText=(value,disk)=>disk&&value>=1024?(value/1024)+' TB':value+' GB';
+function upgradeOptions(base,limit,prices,factor=1){
+ const basePrice=prices.find(([capacity])=>capacity===base)?.[1];if(basePrice===undefined)return [[base,0]];
+ return prices.filter(([capacity])=>capacity>=base&&capacity<=limit)
+  .map(([capacity,price])=>[capacity,Math.round((price-basePrice)*factor*100)/100]);
+}
+function modelUpgrades(){
+ const [name,,memory,disk]=model;
+ // Maximum offered for each demo configuration with restricted memory choices.
+ const surface=surfaces.has(model[8]);
+ return {
+  ram:surface?[[memory,0]]:upgradeOptions(memory,model[9],memoryPrices),
+  ssd:upgradeOptions(disk,model[10],diskPrices,surface?1.2:1)
+ };
+}
+function displayUpgrades(){
+ const surface=surfaces.has(model[8]);
+ document.querySelector('#fixed-memory').hidden=!surface;
+ document.querySelector('#fixed-memory').textContent=model[2]+' GB vast werkgeheugen. Het geheugen van deze Surface is niet uitbreidbaar.';
+ document.querySelector('#memory-choice').hidden=surface;
+ 
+ for(const [key,options] of Object.entries(modelUpgrades())){
+  choices(key,options.map(([capacity,price])=>[String(capacity),key==='ram'?'▦':'▤',capacityText(capacity,key==='ssd'),price?'Meerprijs '+money(price):'Standaard · inbegrepen']),'radio');
+  document.querySelector('#'+key+' input').checked=true;
+ }
+}
+function updateSummary(){
+ if(!model)return;
+ const data=new FormData(form);
+ const warranty=guarantees.find(([id])=>id===data.get('warranty'));
+ const selectedExtras=accessories.filter(([id])=>data.getAll('extras').includes(id));
+ const [name,size,,, ,price]=model;
+ const options=modelUpgrades();
+ const [ram,ramPrice]=options.ram.find(([value])=>value===Number(data.get('ram')))||options.ram[0];
+ const [ssd,ssdPrice]=options.ssd.find(([value])=>value===Number(data.get('ssd')))||options.ssd[0];
+ const office=software.find(([id])=>id===data.get('software'));
+ const upgrades=office&&office[2]?[[office[1],office[2]]]:[];
+ if(ramPrice)upgrades.push(['Werkgeheugen van '+model[2]+' naar '+ram+' GB',ramPrice]);
+ if(ssdPrice)upgrades.push(['SSD van '+capacityText(model[3],true)+' naar '+capacityText(ssd,true),ssdPrice]);
+ const specs=processorDetails(model[8]).join(' · ')+' · '+(desktop?'':String(size).replace('.',',')+' inch · ')+ram+' GB geheugen · '+capacityText(ssd,true)+' SSD'+(model[6]?' · '+model[6]:'')+' · '+(desktop?desktopFeatures:features).filter(([id])=>model[7].includes(id)).map(item=>item[2]).join(', ');
+ const lines=[[name+(' · '+specs),price],...workLines(),...upgrades,[warranty[1],warranty[2]],...selectedExtras.map(([,label,value])=>[label,value])];
+ const total=lines.reduce((sum,[,amount])=>sum+amount,0);
+ const migrate=data.get('migration')==='ja';
+ const service=migrate?'Gegevens overzetten door klonen · nacalculatie · '+tcaEuro(tcaTransferRate)+' per uur. Raming '+tcaTransferDuration+', circa '+tcaEuro(tcaTransferEstimate)+'.':'Gegevensoverdracht: zelf regelen.';
+ const euro=n=>new Intl.NumberFormat('nl-NL',{style:'currency',currency:'EUR'}).format(n);
+ const totalLabel=migrate?('Geschat totaal incl. btw'):('Totaal incl. btw');
+ const grandTotal=total+(migrate?tcaTransferEstimate:0);
+ const totalText=totalLabel+' '+euro(grandTotal);
+ const breakdown=migrate?['Computer en gekozen extra’s: '+money(total),service]:[service];
+ document.querySelector('#picked').textContent=name+' · '+money(price)+'';
+ document.querySelector('#subtotal').textContent=totalText;
+ const item=(label,amount,detail='')=>'<tr><td>'+safe(label)+(detail?'<small>'+safe(detail)+'</small>':'')+'</td><td class="amount">'+(amount===0?'Inbegrepen':euro(amount))+'</td></tr>';
+ const transferRow=migrate?item('Gegevens overzetten',tcaTransferEstimate,'Raming · '+tcaTransferDuration+' à '+tcaEuro(tcaTransferRate)+'. Afrekening op basis van gewerkte uren.'):'';
+ document.querySelector('#receipt').innerHTML='<div class="quote-head"><strong>'+safe(tcaSettings.name||'de winkel')+'</strong><span>'+safe('Vrijblijvende prijsopgave')+'</span></div><table class="quote"><thead><tr><th scope="col">Omschrijving</th><th scope="col" class="amount">'+safe('Bedrag incl. btw')+'</th></tr></thead><tbody>'+item(name,price,specs)+lines.slice(1).map(([label,amount])=>item(label,amount)).join('')+(migrate?'<tr class="quote-sub"><td>Subtotaal computer en extra’s</td><td class="amount">'+euro(total)+'</td></tr>':'')+transferRow+'</tbody><tfoot><tr><th scope="row">'+safe(totalLabel)+'</th><td class="amount">'+euro(grandTotal)+'</td></tr></tfoot></table>'+(migrate?'':'<small>Gegevensoverdracht: zelf regelen.</small>');
+ const note=document.querySelector('#message').value.trim();
+ const summary=lines.map(([label,amount])=>label+' — '+(amount?money(amount):'inbegrepen')).concat(breakdown,totalText).join('\n')+(note?'\n\n'+note:'');
+ document.querySelector('#copytext').value=summary;
+ if(typeof kdwShareLink==='function')kdwShareLink();
+
+}
+document.querySelector('#results').addEventListener('click',event=>{
+ if(event.target.closest('details'))return;
+ const button=event.target.closest('.offer')?.querySelector('button.primary[data-model]');
+ if(!button)return;
+ const chosen=catalog[Number(button.dataset.model)];if(chosen!==model){model=chosen;displayUpgrades()}updateSummary();show(5);
+});
+form.addEventListener('input',updateSummary);
+form.addEventListener('submit',e=>{e.preventDefault();if(step===0&&!budget.validity.valid){document.getElementById('budget-details').open=true;budget.reportValidity();return}if(!next.hidden)show(route[route.indexOf(step)+1])});
+form.addEventListener('change',()=>document.querySelector('#error').textContent='');
+form.addEventListener('input',refreshNav);
+back.onclick=()=>step===0?page(desktop?"setup":"start"):show(route[route.indexOf(step)-1]);refreshNav();
+const cfg=new URLSearchParams(location.hash.slice(1));
+ if(window.parent!==window&&cfg.has('ajax')){
+  document.documentElement.classList.add('integrated');
+  const main=document.querySelector('main');
+  const notifyParent=()=>parent.postMessage({type:'tca-height',height:Math.ceil(main.getBoundingClientRect().height)+2},location.origin);
+  new ResizeObserver(notifyParent).observe(main);
+  notifyParent();
+ }
+const ajax=cfg.get('ajax'),nonce=cfg.get('nonce');
+let connected=false;
+try{connected=Boolean(ajax&&nonce&&new URL(ajax).origin===location.origin&&/^https?:$/.test(location.protocol))}catch{}
+const intro=document.getElementById('contact-intro'),status=document.getElementById('contact-status'),controls=document.getElementById('follow-controls');
+const storeKey='tca-contact-v1';
+let contactToken='',closing=false,lastProgress=0;
+function persistContact(){try{if(contactToken)sessionStorage.setItem(storeKey,JSON.stringify([contactToken,closing]));else sessionStorage.removeItem(storeKey)}catch{}}
+if(connected){try{[contactToken,closing]=JSON.parse(sessionStorage.getItem(storeKey)||'["",false]')}catch{}}
+async function contactRequest(op,fields={}){
+ const data=new URLSearchParams({action:'kiesduswijzer_tca_followup',nonce,op,token:contactToken,...fields});
+ const response=await fetch(ajax,{method:'POST',body:data,credentials:'same-origin',keepalive:true});
+ if(!response.ok||!(await response.json()).success)throw Error('Opslaan mislukt');
+}
+function fullName(prefix){return ['name','surname'].map(key=>document.getElementById(prefix+'-'+key).value.trim()).filter(Boolean).join(' ')}
+function begin(){intro.hidden=true;page('start');controls.hidden=!contactToken}
+async function stopContact(){
+ if(!contactToken)return;
+ closing=true;persistContact();
+ try{if(connected)await contactRequest('close');contactToken='';closing=false;persistContact();controls.hidden=true}
+ catch{controls.hidden=false;document.getElementById('follow-status').textContent='Afmelden is nog niet bevestigd. Probeer het opnieuw.'}
+}
+function trackProgress(force=false){
+ if(!contactToken||closing||!connected)return;
+ 
+ 
+ lastProgress=Date.now();
+ const stage=!setup.hidden?'Werkplek':!start.hidden?'Type computer':sections[step].querySelector('h2').textContent;
+ const selected=Array.from(document.querySelectorAll('#wizard input:checked,#setup input:checked')).filter(el=>(desktop||!el.closest('#setup'))&&(model||!['ram','ssd','warranty','software','extras','migration'].includes(el.name))&&(!desktop||el.name!=='places')).map(el=>el.closest('label')?.querySelector('b')?.textContent||el.value);
+ const snapshot=['Contactnaam: '+fullName('request'),'E-mail in formulier: '+requestEmail.value,'Telefoon: '+document.getElementById('request-phone').value,'Budget: '+(budget.value||'Geen maximum'),...selected,model?document.getElementById('copytext').value:document.getElementById('message').value].join('\n');
+ contactRequest('progress',{snapshot,stage:(device?device+' · ':'')+stage,model:model?.[0]||''}).catch(()=>{lastProgress=0});
+}
+if(!connected)status.textContent='Voorbeeldversie: je kunt deze stap uitproberen zonder gegevens te versturen.';
+document.getElementById('skip-contact').onclick=begin;
+document.getElementById('withdraw').onclick=stopContact;
+document.getElementById('contact-form').onsubmit=async event=>{
+ event.preventDefault();
+ const buttons=[...intro.querySelectorAll('button')];buttons.forEach(b=>b.disabled=true);
+ try{
+ if(connected){contactToken=[...crypto.getRandomValues(new Uint8Array(32))].map(x=>x.toString(16).padStart(2,'0')).join('');await contactRequest('start',{name:fullName('contact'),email:document.getElementById('contact-email').value.trim(),phone:document.getElementById('contact-phone').value,consent:'1'});persistContact()}
+ document.getElementById('request-surname').value=document.getElementById('contact-surname').value;requestName.value=document.getElementById('contact-name').value.trim();requestEmail.value=document.getElementById('contact-email').value.trim();document.getElementById('request-phone').value=document.getElementById('contact-phone').value;event.target.reset();begin()
+ }catch{contactToken='';status.textContent='Opslaan is niet gelukt. Probeer het opnieuw of ga verder zonder gegevens.'}
+ finally{buttons.forEach(b=>b.disabled=false)}
+};
+document.addEventListener('click',e=>{if(!intro.hidden||!contactToken||controls.contains(e.target))return;trackProgress(e.target.closest('button')!==null)});
+let saveTimer;document.addEventListener('input',()=>{clearTimeout(saveTimer);saveTimer=setTimeout(()=>trackProgress(),350)});window.addEventListener('pagehide',()=>trackProgress(true));
+const requestName=document.getElementById('request-name'),requestEmail=document.getElementById('request-email');
+const feedback=document.getElementById('request-status'),actions=['order','consult'].map(id=>document.getElementById(id));
+document.getElementById('request-info').textContent=connected?'Je aanvraag gaat rechtstreeks naar '+(tcaSettings.name||'de winkel')+'.':'Dit is de demo. Je kunt het formulier testen zonder een aanvraag te versturen.';
+let pendingRequest=false,requestKey='',requestData='',sent=false;
+async function submitRequest(kind){
+ if(pendingRequest||!model||!requestName.reportValidity()||!requestEmail.reportValidity())return;
+ 
+ updateSummary();
+ const fields={kind,lead:contactToken,phone:document.getElementById('request-phone').value,name:fullName('request'),email:requestEmail.value.trim(),summary:document.getElementById('copytext').value};
+ const signature=JSON.stringify(fields);
+ if(signature!==requestData){requestKey=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('');requestData=signature;sent=false}
+ if(sent)return;
+ pendingRequest=true;actions.forEach(b=>b.disabled=true);feedback.textContent='Aanvraag verwerken…';
+ try{
+ if(connected){
+ const data=new URLSearchParams({action:'kiesduswijzer_tca_submit_request',nonce,kdw_language:document.documentElement.lang,request_id:requestKey,...fields});
+ const response=await fetch(ajax,{method:'POST',body:data,credentials:'same-origin'});
+ if(!response.ok||!(await response.json()).success)throw Error();
+ }
+ sent=true;if(contactToken)await stopContact();feedback.textContent=connected?(kind==='order'?'Je vraag over de beschikbaarheid is verstuurd.':'Je keuze is voor overleg verstuurd.')+' Ik neem contact met je op via '+fields.email+'.':'De demo is afgerond. Er is geen bericht verzonden.';
+ }catch{feedback.textContent='De verzending is niet bevestigd. Probeer het opnieuw.'}
+ finally{pendingRequest=false;actions.forEach(b=>b.disabled=false);feedback.focus()}
+}
+actions.forEach(b=>b.onclick=()=>submitRequest(b.id));
+form.addEventListener('input',()=>{if(!pendingRequest)feedback.textContent=''});
+if(contactToken){begin();if(closing)stopContact()}else if(tcaSettings.follow===false){begin()}else start.hidden=true;
+</script>
+<script>
+const kdwShareNames=['priority','uses','places','features','migration','ram','ssd','warranty','software','extras'];
+function kdwFrameUrl(){
+ try{return new URL(window.parent.location.href)}catch{return new URL(location.href)}
+}
+function kdwShareLink(){
+ const share=document.querySelector('#kdw-share');
+ share.hidden=tcaConfig.mode!=='live';
+ if(share.hidden||!model)return;
+ const url=kdwFrameUrl();
+ const inputs=[...form.elements].filter(el=>kdwShareNames.includes(el.name));
+ const fields=Object.create(null);
+ for(const input of inputs){
+  if(input.disabled||(['radio','checkbox'].includes(input.type)&&!input.checked))continue;
+  const value=input.value;
+  (fields[input.name]??=[]).push(value);
+ }
+ url.searchParams.set('kdw',JSON.stringify({device,model:model[8],budget:budget.value,fields,
+  monitor:document.querySelector('#monitor input:checked')?.value,peripherals:document.querySelector('#peripherals input:checked')?.value}));
+ const field=document.querySelector('#kdw-share-link');
+ field.value=url.href;
+}
+document.querySelector('#kdw-share-link').addEventListener('focus',event=>event.target.select());
+function kdwRestore(){
+ const data=kdwFrameUrl().searchParams.get('kdw');
+ if(!data||data.length>12000||tcaConfig.mode!=='live')return;
+ let state;
+ try{state=JSON.parse(data)}catch{return;}
+ if(!state||!['laptop','desktop'].includes(state.device)||!state.fields||(['laptop','desktop'].includes(kdwDisplayType)&&state.device!==kdwDisplayType))return;
+ begin();
+ configure(state.device);
+ if(desktop)page('wizard');
+ if(typeof state.budget==='string')budget.value=state.budget;
+ const set=(name,values,fields=form.elements)=>{
+  if(!Array.isArray(values))return;
+  const controls=[...fields].filter(input=>input.name===name&&['checkbox','radio'].includes(input.type));
+  const hasValue=input=>values.includes(input.value);
+  if(controls[0]?.type==='radio'&&!controls.some(hasValue))return;
+  for(const input of controls)input.checked=hasValue(input);
+ };
+ for(const name of ['monitor','peripherals'])if(typeof state[name]==='string')set(name,[state[name]],document.querySelectorAll('#'+name+' input'));
+ const extras=['ram','ssd','warranty','software','extras','migration'];
+ for(const [name,values] of Object.entries(state.fields)){
+  if((kdwShareNames.includes(name)&&!extras.includes(name)))set(name,values);
+ }
+ if(!budget.validity.valid){show(2);return;}
+ const chosen=advise().find(row=>row[8]===state.model);
+ if(!chosen){show(4);return;}
+ model=chosen;
+ displayUpgrades();
+ for(const name of extras)set(name,state.fields[name]);
+ show(7);
+}
+kdwRestore();
+</script>
+</html>

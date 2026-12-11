@@ -1,0 +1,8 @@
+:root{--kdw-accent:#ff994b;--kdw-radius:9px}
+html[data-kdw-theme] .primary,.kdw-primary{background:var(--kdw-accent);border-color:var(--kdw-accent);border-radius:var(--kdw-radius);color:var(--kdw-button-ink,#202220)}
+html[data-kdw-theme] .box,html[data-kdw-theme] .offer{border-color:var(--kdw-border,#dcdedb)}
+.kdw-themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.kdw-theme-card{padding:14px;background:white;border:2px solid #dcdcde;border-radius:12px}
+.kdw-preview{padding:12px;margin:12px 0 0;background:var(--kdw-surface,#faf8f3);border:1px solid var(--kdw-border,#ddd);border-radius:8px;color:#202220}
+.kdw-preview p{font-size:12px;margin:10px 0}.kdw-mini-choice,.kdw-mini-product{padding:7px;background:white;border:1px solid #ddd;border-radius:5px;margin-bottom:8px}.kdw-mini-product{display:flex;gap:8px;align-items:center;font-size:11px}.kdw-mini-product img{width:53px;height:42px;object-fit:cover}.kdw-mobile .kdw-mini-product{display:block}.kdw-mobile .kdw-mini-product img{width:100%;height:62px}.kdw-primary{display:inline-block;padding:6px 9px;font-size:12px;font-weight:650}.kdw-mobile .kdw-preview{max-width:145px;margin-inline:auto}
+.kdw-live-logo{display:block;margin:10px 0}.kdw-feedback{padding:12px;border:1px solid #d7d9d4;border-radius:10px}.kdw-feedback li{margin:5px 0}.kdw-feedback summary{cursor:pointer}

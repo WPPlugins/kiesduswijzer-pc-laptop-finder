@@ -1,0 +1,339 @@
+{
+  "device": {
+    "label": "Computertype",
+    "heading": "Zoek je een desktop of een laptop?",
+    "options": {
+      "desktop": {
+        "title": "Desktop →",
+        "description": ""
+      },
+      "laptop": {
+        "title": "Laptop →",
+        "description": ""
+      }
+    }
+  },
+  "setup": {
+    "label": "Werkplek",
+    "heading": "Wat heb je al op je werkplek?",
+    "options": {}
+  },
+  "monitor": {
+    "label": "Beeldscherm",
+    "heading": "Beeldscherm",
+    "options": {
+      "none": {
+        "title": "Eigen beeldscherm",
+        "description": "Geen meerprijs"
+      },
+      "screen": {
+        "title": "24 inch beeldscherm",
+        "description": "+ € 119"
+      }
+    }
+  },
+  "peripherals": {
+    "label": "Toetsenbord en muis",
+    "heading": "Toetsenbord en muis",
+    "options": {
+      "none": {
+        "title": "Eigen toetsenbord en muis",
+        "description": "Geen meerprijs"
+      },
+      "set": {
+        "title": "Toetsenbord en muis",
+        "description": "+ € 48"
+      },
+      "mouse": {
+        "title": "Alleen een muis",
+        "description": "+ € 19"
+      },
+      "keyboard": {
+        "title": "Alleen een toetsenbord",
+        "description": "+ € 29"
+      }
+    }
+  },
+  "priority": {
+    "label": "Prijs of beste koop",
+    "heading": "Hoe wil je dat we je helpen kiezen?",
+    "options": {
+      "advice": {
+        "title": "Help me de beste koop te vinden",
+        "description": "Ik wil een goede balans tussen prijs en wat de computer kan."
+      },
+      "price": {
+        "title": "Houd het zo voordelig mogelijk",
+        "description": "Laat de goedkoopste computer zien die mijn dagelijkse taken aankan."
+      }
+    }
+  },
+  "budget": {
+    "label": "Budget",
+    "heading": "Ik heb een maximumbedrag in gedachten",
+    "options": {
+      "label": {
+        "title": "Mijn maximale prijs",
+        "description": "Bij desktops telt de gekozen werkplek mee in dit bedrag. Extra's kies je later."
+      }
+    }
+  },
+  "uses": {
+    "label": "Gebruik",
+    "heading": "Wat doe je op je computer?",
+    "options": {
+      "game": {
+        "title": "Gamen",
+        "description": "Bijvoorbeeld Minecraft, De Sims of Fortnite."
+      },
+      "web": {
+        "title": "Internetten en mailen",
+        "description": "Nieuws lezen, bankieren en e-mailen."
+      },
+      "office": {
+        "title": "Werken en leren",
+        "description": "Verslagen schrijven en rekenen in Excel."
+      },
+      "calls": {
+        "title": "Videobellen",
+        "description": "Familie spreken of vergaderen via Teams."
+      },
+      "tabs": {
+        "title": "Veel tegelijk doen",
+        "description": "Veel tabbladen en programma’s openhouden."
+      },
+      "photo": {
+        "title": "Foto’s bewerken",
+        "description": "Fotoalbums maken en kleuren aanpassen."
+      },
+      "video": {
+        "title": "Video’s monteren",
+        "description": "Filmpjes knippen, bewerken en exporteren."
+      }
+    }
+  },
+  "laptop_features": {
+    "label": "Laptopopties",
+    "heading": "Wat vind je handig op je laptop?",
+    "options": {
+      "touch": {
+        "title": "Touchscreen",
+        "description": "Bedien je laptop ook door het scherm aan te raken."
+      },
+      "light": {
+        "title": "Verlicht toetsenbord",
+        "description": "Zie de toetsen ook als je ’s avonds typt."
+      },
+      "num": {
+        "title": "Apart cijferblok",
+        "description": "Voer bedragen in met de cijfers rechts op het toetsenbord."
+      },
+      "usb": {
+        "title": "Opladen via USB-C",
+        "description": "Gebruik een geschikte USB-C-lader voor je laptop."
+      },
+      "finger": {
+        "title": "Vingerafdruklezer",
+        "description": "Meld je aan met je vinger."
+      },
+      "mat": {
+        "title": "Mat scherm",
+        "description": "Minder spiegeling als je bij een raam werkt."
+      }
+    }
+  },
+  "desktop_features": {
+    "label": "Desktopopties",
+    "heading": "Wat vind je handig op je desktop?",
+    "options": {
+      "wifi": {
+        "title": "Wifi",
+        "description": "Draadloos verbinden met je netwerk."
+      },
+      "compact": {
+        "title": "Kleine behuizing",
+        "description": "Neemt weinig plek in op je bureau."
+      },
+      "dual": {
+        "title": "Twee schermen aansluiten",
+        "description": "Handig om documenten naast elkaar te zetten."
+      },
+      "expand": {
+        "title": "Ruimte voor uitbreiding",
+        "description": "Meer ruimte in de kast voor extra onderdelen."
+      }
+    }
+  },
+  "places": {
+    "label": "Schermformaat",
+    "heading": "Welk schermformaat past bij jou?",
+    "options": {
+      "travel": {
+        "title": "13,3 inch · Onderweg",
+        "description": "Een kleine laptop past makkelijker in je tas."
+      },
+      "both": {
+        "title": "14 inch · Allround",
+        "description": "Een middenmaat voor thuis en onderweg."
+      },
+      "desk": {
+        "title": "15,6 inch · Aan tafel",
+        "description": "Een groot scherm geeft meer overzicht."
+      },
+      "unknown": {
+        "title": "Ik weet het niet",
+        "description": "Bekijk wat past bij je gebruik en budget."
+      }
+    }
+  },
+  "laptop_advice": {
+    "label": "Laptopadvies",
+    "heading": "Jouw laptopadvies",
+    "options": {}
+  },
+  "desktop_advice": {
+    "label": "Desktopadvies",
+    "heading": "Jouw desktopadvies",
+    "options": {}
+  },
+  "transfer": {
+    "label": "Overzetten",
+    "heading": "Wil je verder werken zoals je gewend bent?",
+    "options": {}
+  },
+  "migration": {
+    "label": "Keuze gegevensoverdracht",
+    "heading": "Wil je dat ik je gegevens overzet?",
+    "options": {
+      "ja": {
+        "title": "Ja, graag overzetten",
+        "description": "Gemiddeld € 217,80 · achteraf op basis van gewerkte uren"
+      },
+      "nee": {
+        "title": "Nee, ik regel het zelf",
+        "description": "Geen kosten voor gegevensoverdracht"
+      }
+    }
+  },
+  "upgrades": {
+    "label": "Extra’s en upgrades",
+    "heading": "Maak je computer compleet",
+    "options": {}
+  },
+  "ram": {
+    "label": "RAM",
+    "heading": "Werkgeheugen",
+    "options": {}
+  },
+  "ssd": {
+    "label": "SSD",
+    "heading": "SSD-opslag",
+    "options": {}
+  },
+  "warranty": {
+    "label": "Garantie",
+    "heading": "Servicegarantie",
+    "options": {
+      "basis": {
+        "title": "6 maanden servicegarantie",
+        "description": ""
+      },
+      "jaar": {
+        "title": "1 jaar servicegarantie",
+        "description": ""
+      }
+    }
+  },
+  "software": {
+    "label": "Office",
+    "heading": "Office voor deze computer",
+    "options": {
+      "geen": {
+        "title": "Geen nieuw Office-pakket",
+        "description": ""
+      },
+      "office-2024-pro": {
+        "title": "Office 2024 Professional",
+        "description": ""
+      },
+      "office-365-personal": {
+        "title": "Office 365 Personal · 1 jaar",
+        "description": ""
+      }
+    }
+  },
+  "extras": {
+    "label": "Accessoires",
+    "heading": "Accessoires – indicatieprijzen",
+    "options": {
+      "muis": {
+        "title": "Draadloze muis",
+        "description": ""
+      },
+      "hoes": {
+        "title": "Beschermhoes op laptopmaat",
+        "description": ""
+      },
+      "toets": {
+        "title": "Extern toetsenbord",
+        "description": ""
+      },
+      "scherm": {
+        "title": "24 inch beeldscherm",
+        "description": ""
+      },
+      "1TB Externe HDD": {
+        "title": "1TB Externe HDD",
+        "description": ""
+      },
+      "1TB Externe SSD": {
+        "title": "1TB Externe SSD",
+        "description": ""
+      }
+    }
+  },
+  "contact_start": {
+    "label": "Contactgegevens bij aanvang",
+    "heading": "PC-configurator",
+    "options": {
+      "name": {
+        "title": "Naam",
+        "description": ""
+      },
+      "surname": {
+        "title": "Achternaam",
+        "description": ""
+      },
+      "email": {
+        "title": "E-mailadres",
+        "description": ""
+      },
+      "phone": {
+        "title": "Telefoonnummer",
+        "description": ""
+      }
+    }
+  },
+  "contact_end": {
+    "label": "Contactvelden bij de aanvraag",
+    "heading": "Jouw contactgegevens",
+    "options": {
+      "name": {
+        "title": "Naam",
+        "description": ""
+      },
+      "surname": {
+        "title": "Achternaam",
+        "description": ""
+      },
+      "email": {
+        "title": "E-mailadres",
+        "description": ""
+      },
+      "phone": {
+        "title": "Telefoonnummer",
+        "description": ""
+      }
+    }
+  }
+}

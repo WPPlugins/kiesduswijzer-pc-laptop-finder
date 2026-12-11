@@ -1,0 +1,339 @@
+{
+  "device": {
+    "label": "Computer type",
+    "heading": "Are you looking for a desktop or a laptop?",
+    "options": {
+      "desktop": {
+        "title": "Desktop →",
+        "description": ""
+      },
+      "laptop": {
+        "title": "Laptop →",
+        "description": ""
+      }
+    }
+  },
+  "setup": {
+    "label": "Workspace",
+    "heading": "What do you already have at your desk?",
+    "options": {}
+  },
+  "monitor": {
+    "label": "Monitor",
+    "heading": "Monitor",
+    "options": {
+      "none": {
+        "title": "Own monitor",
+        "description": "No extra charge"
+      },
+      "screen": {
+        "title": "24-inch monitor",
+        "description": "+ € 119"
+      }
+    }
+  },
+  "peripherals": {
+    "label": "Keyboard and mouse",
+    "heading": "Keyboard and mouse",
+    "options": {
+      "none": {
+        "title": "Own keyboard and mouse",
+        "description": "No extra charge"
+      },
+      "set": {
+        "title": "Keyboard and mouse",
+        "description": "+ € 48"
+      },
+      "mouse": {
+        "title": "Mouse only",
+        "description": "+ € 19"
+      },
+      "keyboard": {
+        "title": "Keyboard only",
+        "description": "+ € 29"
+      }
+    }
+  },
+  "priority": {
+    "label": "Price or best value",
+    "heading": "How would you like us to help you choose?",
+    "options": {
+      "advice": {
+        "title": "Help me find the best value",
+        "description": "I want a good balance between price and performance."
+      },
+      "price": {
+        "title": "Keep the price as low as possible",
+        "description": "Show me the least expensive computer that can handle my everyday tasks."
+      }
+    }
+  },
+  "budget": {
+    "label": "Budget",
+    "heading": "I have a maximum budget in mind",
+    "options": {
+      "label": {
+        "title": "My maximum budget",
+        "description": "For desktops, this includes your workspace setup. You can choose extras later."
+      }
+    }
+  },
+  "uses": {
+    "label": "Use",
+    "heading": "What do you use your computer for?",
+    "options": {
+      "game": {
+        "title": "Gaming",
+        "description": "For example, Minecraft, The Sims or Fortnite."
+      },
+      "web": {
+        "title": "Browsing and email",
+        "description": "Reading news, online banking and email."
+      },
+      "office": {
+        "title": "Work and study",
+        "description": "Writing reports and using spreadsheets."
+      },
+      "calls": {
+        "title": "Video calls",
+        "description": "Keeping in touch with family or meeting in Teams."
+      },
+      "tabs": {
+        "title": "Multitasking",
+        "description": "Keeping many tabs and programs open."
+      },
+      "photo": {
+        "title": "Photo editing",
+        "description": "Creating photo albums and adjusting colours."
+      },
+      "video": {
+        "title": "Video editing",
+        "description": "Cutting, editing and exporting video clips."
+      }
+    }
+  },
+  "laptop_features": {
+    "label": "Laptop features",
+    "heading": "Which laptop features would you like?",
+    "options": {
+      "touch": {
+        "title": "Touchscreen",
+        "description": "Control your laptop by touching the screen."
+      },
+      "light": {
+        "title": "Backlit keyboard",
+        "description": "See the keys when typing at night."
+      },
+      "num": {
+        "title": "Separate numeric keypad",
+        "description": "Enter numbers using the keypad on the right."
+      },
+      "usb": {
+        "title": "USB-C charging",
+        "description": "Use a compatible USB-C charger."
+      },
+      "finger": {
+        "title": "Fingerprint reader",
+        "description": "Sign in with your fingerprint."
+      },
+      "mat": {
+        "title": "Matte display",
+        "description": "Reduce reflections when working by a window."
+      }
+    }
+  },
+  "desktop_features": {
+    "label": "Desktop features",
+    "heading": "Which desktop features would you like?",
+    "options": {
+      "wifi": {
+        "title": "Wifi",
+        "description": "Connect to your network wirelessly."
+      },
+      "compact": {
+        "title": "Small case",
+        "description": "Takes up less space on your desk."
+      },
+      "dual": {
+        "title": "Connect two monitors",
+        "description": "Useful for viewing documents side by side."
+      },
+      "expand": {
+        "title": "Room to expand",
+        "description": "More room inside the case for extra components."
+      }
+    }
+  },
+  "places": {
+    "label": "Screen size",
+    "heading": "Which screen size suits you?",
+    "options": {
+      "travel": {
+        "title": "13.3 inches – On the move",
+        "description": "A small laptop fits more easily in your bag."
+      },
+      "both": {
+        "title": "14 inches – All-round",
+        "description": "Medium-sized for home and travel."
+      },
+      "desk": {
+        "title": "15.6 inches – At a desk",
+        "description": "A larger screen gives you more space."
+      },
+      "unknown": {
+        "title": "I am not sure",
+        "description": "See what fits your needs and budget."
+      }
+    }
+  },
+  "laptop_advice": {
+    "label": "Laptop recommendations",
+    "heading": "Your laptop recommendations",
+    "options": {}
+  },
+  "desktop_advice": {
+    "label": "Desktop recommendations",
+    "heading": "Your desktop recommendations",
+    "options": {}
+  },
+  "transfer": {
+    "label": "Data transfer",
+    "heading": "Would you like to keep working as you do now?",
+    "options": {}
+  },
+  "migration": {
+    "label": "Data transfer choice",
+    "heading": "Would you like us to transfer your data?",
+    "options": {
+      "ja": {
+        "title": "Yes, please transfer my data",
+        "description": "Approximately €217.80, billed by the hour"
+      },
+      "nee": {
+        "title": "No, I will handle it myself",
+        "description": "No data transfer charge"
+      }
+    }
+  },
+  "upgrades": {
+    "label": "Extras and upgrades",
+    "heading": "Complete your setup",
+    "options": {}
+  },
+  "ram": {
+    "label": "RAM",
+    "heading": "Memory",
+    "options": {}
+  },
+  "ssd": {
+    "label": "SSD",
+    "heading": "SSD storage",
+    "options": {}
+  },
+  "warranty": {
+    "label": "Warranty",
+    "heading": "Service warranty",
+    "options": {
+      "basis": {
+        "title": "6-month service warranty",
+        "description": ""
+      },
+      "jaar": {
+        "title": "1-year service warranty",
+        "description": ""
+      }
+    }
+  },
+  "software": {
+    "label": "Office",
+    "heading": "Office for this computer",
+    "options": {
+      "geen": {
+        "title": "No new Office package",
+        "description": ""
+      },
+      "office-2024-pro": {
+        "title": "Office 2024 Professional",
+        "description": ""
+      },
+      "office-365-personal": {
+        "title": "Office 365 Personal – 1 year",
+        "description": ""
+      }
+    }
+  },
+  "extras": {
+    "label": "Accessories",
+    "heading": "Accessories – estimated prices",
+    "options": {
+      "muis": {
+        "title": "Wireless mouse",
+        "description": ""
+      },
+      "hoes": {
+        "title": "Laptop sleeve matched to size",
+        "description": ""
+      },
+      "toets": {
+        "title": "External keyboard",
+        "description": ""
+      },
+      "scherm": {
+        "title": "24-inch monitor",
+        "description": ""
+      },
+      "1TB Externe HDD": {
+        "title": "1 TB external HDD",
+        "description": ""
+      },
+      "1TB Externe SSD": {
+        "title": "1 TB external SSD",
+        "description": ""
+      }
+    }
+  },
+  "contact_start": {
+    "label": "Contact details at the start",
+    "heading": "PC & Laptop Finder",
+    "options": {
+      "name": {
+        "title": "First name",
+        "description": ""
+      },
+      "surname": {
+        "title": "Last name",
+        "description": ""
+      },
+      "email": {
+        "title": "Email address",
+        "description": ""
+      },
+      "phone": {
+        "title": "Phone number",
+        "description": ""
+      }
+    }
+  },
+  "contact_end": {
+    "label": "Request contact fields",
+    "heading": "Your contact details",
+    "options": {
+      "name": {
+        "title": "First name",
+        "description": ""
+      },
+      "surname": {
+        "title": "Last name",
+        "description": ""
+      },
+      "email": {
+        "title": "Email address",
+        "description": ""
+      },
+      "phone": {
+        "title": "Phone number",
+        "description": ""
+      }
+    }
+  }
+}
